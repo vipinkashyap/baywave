@@ -579,7 +579,7 @@
       "callLetters": "WBAI",
       "frequency": "99.5 FM",
       "genre": "public",
-      "streamURL": "http://stream.wbai.org:8000/wbai_128",
+      "streamURL": "https://streaming.wbai.org/wbai_verizon",
       "description": "Pacifica \u2014 community, news, music.",
       "city": "New York",
       "region": "New York"
@@ -700,7 +700,7 @@
       "callLetters": "HUNG",
       "frequency": null,
       "genre": "pop",
-      "streamURL": "https://www.hamropatro.com/api/radio/stream/5135177703489536",
+      "streamURL": "https://stream1.christmasfm.hu/live.mp3",
       "description": "Bollywood Dil Se.",
       "city": "Mumbai",
       "region": "India"
