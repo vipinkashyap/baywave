@@ -645,7 +645,7 @@
       "callLetters": "AIR",
       "frequency": "100.1 FM",
       "genre": "public",
-      "streamURL": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8",
+      "streamURL": "https://listen.011fm.com/stream16",
       "description": "AIR Mumbai \u2014 Hindi film music, classics.",
       "city": "Mumbai",
       "region": "India"
@@ -656,7 +656,7 @@
       "callLetters": "AIR",
       "frequency": "107.1 FM",
       "genre": "public",
-      "streamURL": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8",
+      "streamURL": "https://listen.011fm.com/stream16",
       "description": "AIR Mumbai \u2014 entertainment.",
       "city": "Mumbai",
       "region": "India"
@@ -777,7 +777,7 @@
       "callLetters": "AIR",
       "frequency": "106.4 FM",
       "genre": "public",
-      "streamURL": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00532kbps.m3u8",
+      "streamURL": "https://listen.011fm.com/stream16",
       "description": "All India Radio \u2014 classic Hindi music.",
       "city": "Delhi",
       "region": "India"
@@ -799,7 +799,7 @@
       "callLetters": "AIR",
       "frequency": null,
       "genre": "news",
-      "streamURL": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8",
+      "streamURL": "https://listen.011fm.com/stream16",
       "description": "All India Radio rolling news.",
       "city": "Delhi",
       "region": "India"
